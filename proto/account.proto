@@ -3,7 +3,7 @@ syntax = "proto3";
 package  account.v1;
 
 service AccountService {
-  rpc GetAccoutn (GetAccountRequest) returns (GetAccountResponse);
+  rpc GetAccount (GetAccountRequest) returns (GetAccountResponse);
 }
 
 message GetAccountRequest {
