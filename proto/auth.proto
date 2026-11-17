@@ -12,7 +12,7 @@ service AuthService {
   rpc TelegramInit (google.protobuf.Empty) returns (TelegramInitResponse);
   rpc TelegramVerify (TelegramVrerifyRequest) returns (TelegramVerifyResponse);
   rpc TelegramComplete (TelegramCompleteRequest) returns (TelegramCompleteResponse);
-  rpc TelegramConsume (TelegramConsumeRequest) returns (TelegramConsumeResponse)
+  rpc TelegramConsume (TelegramConsumeRequest) returns (TelegramConsumeResponse);
 }
 
 message SendOtpRequest {
