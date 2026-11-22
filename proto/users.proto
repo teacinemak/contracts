@@ -5,7 +5,7 @@ package users.v1;
 service UserService {
   rpc GetMe (GetMeRequest) returns (GetMeReasponse);
 
-  rpc CreateUser (CreateUserRequest) returns (CreateUserResponse)
+  rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
  }
 
 message GetMeRequest {
