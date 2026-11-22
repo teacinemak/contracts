@@ -2,7 +2,7 @@ syntax = 'proto3';
 
 package users.v1;
 
-service UserService {
+service UsersService {
   rpc GetMe (GetMeRequest) returns (GetMeReasponse);
 
   rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
