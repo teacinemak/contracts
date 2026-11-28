@@ -6,7 +6,7 @@ echo "Generating Go protobuf (media)..."
 protoc -I ./proto \
     --go_out=./gen/go \
     --go-grpc_out=./gen/go \
-    --go-opt=module=github.com/teacinemak/contracts \
+    --go_opt=module=github.com/teacinemak/contracts \
     --go-grpc_opt=module=github.com/teacinemak/contracts \
     ./proto/media.proto
 
