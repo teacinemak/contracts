@@ -24,16 +24,16 @@ message GetTheaterResponse {
 }
 
 message CreateTheaterRequest {
-  string name = 1;
+  string name    = 1;
   string address = 2;
 }
 
 message CreateTheaterResponse {
-  bool ok = 1;
+  Theater theater = 1;
 }
 
 message Theater {
-  string id = 1;
-  string name = 2;
+  string id      = 1;
+  string name    = 2;
   string address = 3;
 }
