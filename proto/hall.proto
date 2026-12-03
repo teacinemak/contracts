@@ -24,7 +24,7 @@ message GetHallRequest {
 }
 
 message GetHallResponse {
-  Hall halls = 1;
+  Hall hall = 1;
 }
 
 message ListHallsRequest {
@@ -32,7 +32,7 @@ message ListHallsRequest {
 }
 
 message ListHallsResponse {
-  repeated Hall hall = 1;
+  repeated Hall halls = 1;
 }
 
 message Hall {
